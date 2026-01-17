@@ -1,0 +1,30 @@
+item,category,disposal,tip
+banana peel,Wet Waste,Compost at home or give to wet waste bin,Turns into natural manure
+vegetable peels,Wet Waste,Compost or wet waste bin,Best for composting
+leftover food,Wet Waste,Wet waste bin / compost,Avoid food waste
+tea waste,Wet Waste,Compost,Good for plants
+coffee grounds,Wet Waste,Compost,Improves soil quality
+eggshells,Wet Waste,Compost,Adds calcium to soil
+paper,Dry Waste,Recycle in dry waste bin,Save trees by recycling paper
+cardboard,Dry Waste,Recycle,Flatten boxes before disposal
+plastic bottle,Dry Waste,Recycle in plastic collection bin,Rinse before recycling
+plastic cover,Dry Waste,Recycle if possible / dry waste bin,Avoid single-use plastics
+plastic spoon,Dry Waste,Dry waste bin,Use steel alternatives
+glass bottle,Dry Waste,Recycle in glass collection bin,Glass is 100% recyclable
+metal can,Dry Waste,Recycle,Metal recycling saves energy
+tin can,Dry Waste,Recycle,Reuse and recycle metals
+old clothes,Dry Waste,Donate or textile recycling,Reuse reduces waste
+milk packet,Dry Waste,Wash and recycle,Keep it clean for recycling
+thermocol,Dry Waste,Dry waste bin (not recyclable easily),Avoid thermocol usage
+battery,E-Waste,Give to e-waste collection center,Batteries are hazardous
+mobile phone,E-Waste,E-waste collection center,Recover valuable metals
+charger,E-Waste,E-waste bin,Do not throw in normal dustbin
+earphones,E-Waste,E-waste collection center,Proper disposal prevents pollution
+laptop,E-Waste,E-waste recycling center,Recycling reduces mining
+printer cartridge,E-Waste,E-waste collection center,Refill or recycle cartridges
+tube light,Hazardous Waste,Hazardous waste / e-waste center,Contains mercury
+cfl bulb,Hazardous Waste,Hazardous waste disposal,Do not break it
+medicine strip,Hazardous Waste,Return to pharmacy / hazardous waste,Do not mix with normal waste
+expired medicine,Hazardous Waste,Return to pharmacy,Safe disposal protects water bodies
+paint can,Hazardous Waste,Hazardous waste disposal,Avoid dumping into soil
+sanitary pad,Hazardous Waste,Wrap and dispose in sanitary waste bin,Use biodegradable alternatives
